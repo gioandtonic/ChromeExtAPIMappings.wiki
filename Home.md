@@ -5,6 +5,11 @@
 * https://github.com/rivasdiaz/helloworld-chrome-extension-kotlin
 
 
+## Chrome Extension Samples
+
+* https://github.com/GoogleChrome/chrome-extensions-samples
+
+
 ## Hello world chrome extension in Kotlin
 
 * https://github.com/rivasdiaz/helloworld-chrome-extension-kotlin
