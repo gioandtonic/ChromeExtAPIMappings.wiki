@@ -46,3 +46,8 @@
 * https://github.com/JetBrains/kotlin-wrappers/tree/master/kotlin-react
 * https://reactjs.org/tutorial/tutorial.html 
 * https://github.com/rivasdiaz/react-tutorial-kotlin
+
+
+## Publishing your Kotlin Multiplatform library to Maven Central 
+
+* https://dev.to/kotlin/how-to-build-and-publish-a-kotlin-multiplatform-library-going-public-4a8k
